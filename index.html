@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Summary</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #e0e8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      width: 350px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .card-header {
+      background: #382ae1;
+      padding: 30px;
+      color: white;
+    }
+
+    .card-header img {
+      width: 100%;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h2 {
+      margin: 10px 0;
+      color: #1f2f56;
+    }
+
+    .card-body p {
+      color: #7280a7;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .plan-box {
+      background: #f8f9fe;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .plan-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .plan-info img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .plan-text {
+      text-align: left;
+    }
+
+    .plan-text strong {
+      color: #1f2f56;
+      font-size: 14px;
+    }
+
+    .plan-text span {
+      display: block;
+      color: #7280a7;
+      font-size: 13px;
+    }
+
+    .change-link {
+      color: #382ae1;
+      font-size: 13px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: #382ae1;
+      color: white;
+      box-shadow: 0 5px 10px rgba(56,42,225,0.4);
+      margin-bottom: 15px;
+    }
+
+    .btn-secondary {
+      background: none;
+      color: #7280a7;
+    }
+    .change-link:hover{
+      color: hsl(245, 75%, 52%);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <!-- You can replace this with an illustration -->
+      <img src="./images/illustration-hero.svg" alt="Music Illustration">
+    </div>
+
+    <div class="card-body">
+      <h2>Order Summary</h2>
+      <p>You can now listen to millions of songs, audiobooks, and podcasts on any device anywhere you like!</p>
+
+      <div class="plan-box">
+        <div class="plan-info">
+          <img src="./images/icon-music.svg" alt="Music Icon">
+          <div class="plan-text">
+            <strong>Annual Plan</strong>
+            <span>$59.99/year</span>
+          </div>
+        </div>
+        <a href="#" class="change-link">Change</a>
+      </div>
+
+      <button class="btn btn-primary">Proceed to Payment</button>
+      <button class="btn btn-secondary">Cancel Order</button>
+    </div>
+  </div>
+
+</body>
+</html>
